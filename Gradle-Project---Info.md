@@ -1,1 +1,1 @@
-Gradle-Project
+![Gradle Logo](https://upload.wikimedia.org/wikipedia/en/a/ab/Updated_logo_for_Gradle.png)
