@@ -1,3 +1,6 @@
+Ein alternativer Ansatz mit Karma findet sich unter https://github.com/JetBrains/kotlin/tree/master/libraries/stdlib/js
+
+
 1)	Kopiere den Testordner von „MatrixUI“ in Git
 2)	Erstellen einer Testklasse
 * In dem Ordner „test“  „matrix“ eine neue Kotlin Datei erstellen, bzw. eine der bestehenden Klassen dort kopieren
@@ -22,4 +25,3 @@
 * Die Ergebnisse kann man dann in der Konsole im Browser überprüfen
 * Mit `console.log()` können noch weitere Nachrichten geschrieben werden
  
-
