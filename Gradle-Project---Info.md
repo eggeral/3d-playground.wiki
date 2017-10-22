@@ -133,7 +133,7 @@ index.html muss angepasst werden --> `<script src='lib/kotlin.js'></script>` zu 
 3. 3d-playground/.idea löschen
 4. 3d-playground/3d-playground.iml löschen
 5. 3d-playground(das Verzeichnis) mit IntelliJ öffnen
-6. Grade import alles auf Default lassen und <ok>
+6. Gradle import alles auf Default lassen und <ok>
 7. Im Terminal: git clean -xdf
 8. git reset --hard
 9. 3d-playground starten 
