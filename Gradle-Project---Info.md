@@ -126,7 +126,8 @@ index.html muss angepasst werden --> `<script src='lib/kotlin.js'></script>` zu 
 
 
 
-## Anleitung für switch_to_gradle (Sollte eigentlich ohne weitere Installationen funktionieren):
+## Anleitung für switch_to_gradle: 
+(Sollte eigentlich ohne weitere Installationen funktionieren)
 
 1. git checkout switch_to_gradle
 2. IntelliJ schließen
